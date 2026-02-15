@@ -36,7 +36,7 @@ venv/
 .vscode/
 
 # DVC - Data Version Control
-/data/raw
+
 /data/processed
 /models
 .dvc/tmp/
